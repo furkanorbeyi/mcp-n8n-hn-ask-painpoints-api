@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-hn-ask-painpoints-api": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "furkan_orbeyi/hn-ask-painpoints-api"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
+      }
+    }
+  }
+}
